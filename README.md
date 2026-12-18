@@ -79,4 +79,4 @@ The small, low-resolution TFT makes dots crowd together at close range, and the 
 
 ## Credits
 
-Olatunbosun Lapite and Ehsan Ibrahim, ECE 203, Princeton University. The sketch is built on a mini radar kit's example code; we added the I2C LCD readout.
+Olatunbosun Lapite and Ehsan Ibrahim, ECE 203, Princeton University.
